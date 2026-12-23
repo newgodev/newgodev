@@ -24,7 +24,7 @@
 
 ### Open-Source &amp; Security Work
 
-- [**HiveForensics-AI/knolo-core**](https://github.com/HiveForensics-AI/knolo-core/pulls?q=is%3Apr+is%3Amerged+author%3Anewgodev) (`Apache-2.0`): [merged PRs](https://github.com/HiveForensics-AI/knolo-core/pulls?q=is%3Apr+is%3Amerged+author%3Anewgodev) across core validation, binary/CBOR parsing, CLI/MCP path guards, and regression tests.
+- [**HiveForensics-AI/knolo-core**](https://github.com/HiveForensics-AI/knolo-core) (`Apache-2.0`): [merged PRs](https://github.com/HiveForensics-AI/knolo-core/pulls?q=is%3Apr+is%3Amerged+author%3Anewgodev) across core validation, binary/CBOR parsing, CLI/MCP path guards, and regression tests.
 - **Immunefi (`Intmax V3`)**: reported Critical (`#105161`) in inter-channel ERC-20 claim materialization.
 
 ---
