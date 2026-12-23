@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="ngGold" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0.0" stop-color="#FFF3C9"/>
+      <stop offset="0.2" stop-color="#FDD35E"/>
+      <stop offset="0.48" stop-color="#FCBC24"/>
+      <stop offset="0.76" stop-color="#E0A310"/>
+      <stop offset="1.0" stop-color="#FFDE8C"/>
+    </linearGradient>
+    <linearGradient id="ngBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFF3C9" stop-opacity="0.32"/>
+      <stop offset="0.45" stop-color="#FCBC24" stop-opacity="0.14"/>
+      <stop offset="1.0" stop-color="#FFDE8C" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="ngRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#FCBC24" stop-opacity="0"/>
+      <stop offset="0.22" stop-color="#FCBC24" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#FFF3C9" stop-opacity="1"/>
+      <stop offset="0.78" stop-color="#FCBC24" stop-opacity="0.85"/>
+      <stop offset="1.0" stop-color="#FCBC24" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="ngMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1280" height="320">
+      <g transform="translate(274.2, 38.0) scale(0.5317)">
+        <g transform="translate(-9.81967,-30.5574) scale(0.901639)">
+          <clipPath id="mcJm">
+            <rect x="0" y="96" width="512" height="416"/>
+          </clipPath>
+          <g clip-path="url(#mcJm)">
+            <polyline points="104,372 104,96 200,372 272,96 344,372 416,96" fill="none" stroke="#ffffff" stroke-width="54" stroke-linejoin="miter" stroke-miterlimit="30" stroke-linecap="butt"/>
+          </g>
+        </g>
+        <g transform="translate(460,86.9056) scale(1.45516)">
+          <clipPath id="waJw">
+            <rect x="-400" y="0" width="1391" height="150"/>
+          </clipPath>
+          <clipPath id="wbJw">
+            <rect x="-400" y="0" width="1391" height="219"/>
+          </clipPath>
+          <g clip-path="url(#waJw)">
+            <polyline points="0,150 0,0 75,150 93,0" fill="none" stroke="#ffffff" stroke-width="36" stroke-linejoin="miter" stroke-miterlimit="30" stroke-linecap="butt"/>
+            <polyline points="181,0 94,0 94,150 181,150" fill="none" stroke="#ffffff" stroke-width="36" stroke-linejoin="miter" stroke-miterlimit="30" stroke-linecap="butt"/>
+            <polyline points="402,27 375,0 336,0 309,27 309,123 336,150 375,150 402,123 402,78 355.5,78" fill="none" stroke="#ffffff" stroke-width="36" stroke-linejoin="miter" stroke-miterlimit="30" stroke-linecap="butt"/>
+            <polyline points="432,0 471,0 498,27 498,123 471,150 432,150 405,123 405,27 432,0" fill="none" stroke="#ffffff" stroke-width="36" stroke-linejoin="miter" stroke-miterlimit="30" stroke-linecap="butt"/>
+            <polyline points="501,150 501,0 558,0 591,33 591,117 558,150 501,150" fill="none" stroke="#ffffff" stroke-width="36" stroke-linejoin="miter" stroke-miterlimit="30" stroke-linecap="butt"/>
+          </g>
+          <g clip-path="url(#wbJw)">
+            <polyline points="176,0 212.45,150 243.5,51 274.55,150 311,0" fill="none" stroke="#ffffff" stroke-width="36" stroke-linejoin="miter" stroke-miterlimit="30" stroke-linecap="butt"/>
+          </g>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="14" fill="#0B0B0E" stroke="url(#ngBorder)" stroke-width="1"/>
+  <rect x="28" y="28" width="16" height="1.5" fill="#FCBC24" opacity="0.65"/>
+  <rect x="28" y="28" width="1.5" height="16" fill="#FCBC24" opacity="0.65"/>
+  <rect x="1236" y="28" width="16" height="1.5" fill="#FCBC24" opacity="0.65"/>
+  <rect x="1250.5" y="28" width="1.5" height="16" fill="#FCBC24" opacity="0.65"/>
+  <rect x="28" y="290.5" width="16" height="1.5" fill="#FCBC24" opacity="0.65"/>
+  <rect x="28" y="276" width="1.5" height="16" fill="#FCBC24" opacity="0.65"/>
+  <rect x="1236" y="290.5" width="16" height="1.5" fill="#FCBC24" opacity="0.65"/>
+  <rect x="1250.5" y="276" width="1.5" height="16" fill="#FCBC24" opacity="0.65"/>
+  <rect width="1280" height="320" fill="url(#ngGold)" mask="url(#ngMask)"/>
+  <rect x="340" y="280" width="600" height="1.5" fill="url(#ngRule)"/>
+</svg>
