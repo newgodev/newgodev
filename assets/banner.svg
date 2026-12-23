@@ -1,26 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260">
   <defs>
-    <linearGradient id="ngGold" x1="0" y1="0" x2="0.3" y2="1">
+    <linearGradient id="ngGold" gradientUnits="userSpaceOnUse" x1="615" y1="52" x2="665" y2="214">
       <stop offset="0.0" stop-color="#FFF3C9"/>
       <stop offset="0.2" stop-color="#FDD35E"/>
       <stop offset="0.48" stop-color="#FCBC24"/>
       <stop offset="0.76" stop-color="#E0A310"/>
       <stop offset="1.0" stop-color="#FFDE8C"/>
     </linearGradient>
-    <linearGradient id="ngBorder" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0.0" stop-color="#FFF3C9" stop-opacity="0.32"/>
-      <stop offset="0.45" stop-color="#FCBC24" stop-opacity="0.14"/>
-      <stop offset="1.0" stop-color="#FFDE8C" stop-opacity="0.28"/>
-    </linearGradient>
-    <linearGradient id="ngRule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0.0" stop-color="#FCBC24" stop-opacity="0"/>
-      <stop offset="0.22" stop-color="#FCBC24" stop-opacity="0.85"/>
-      <stop offset="0.5" stop-color="#FFF3C9" stop-opacity="1"/>
-      <stop offset="0.78" stop-color="#FCBC24" stop-opacity="0.85"/>
-      <stop offset="1.0" stop-color="#FCBC24" stop-opacity="0"/>
-    </linearGradient>
-    <mask id="ngMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1280" height="320">
-      <g transform="translate(274.2, 38.0) scale(0.5317)">
+    <mask id="ngMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1280" height="260">
+      <g transform="translate(302.61, 25.36) scale(0.48)">
         <g transform="translate(-9.81967,-30.5574) scale(0.901639)">
           <clipPath id="mcJm">
             <rect x="0" y="96" width="512" height="416"/>
@@ -50,15 +38,6 @@
       </g>
     </mask>
   </defs>
-  <rect x="0.5" y="0.5" width="1279" height="319" rx="14" fill="#0B0B0E" stroke="url(#ngBorder)" stroke-width="1"/>
-  <rect x="28" y="28" width="16" height="1.5" fill="#FCBC24" opacity="0.65"/>
-  <rect x="28" y="28" width="1.5" height="16" fill="#FCBC24" opacity="0.65"/>
-  <rect x="1236" y="28" width="16" height="1.5" fill="#FCBC24" opacity="0.65"/>
-  <rect x="1250.5" y="28" width="1.5" height="16" fill="#FCBC24" opacity="0.65"/>
-  <rect x="28" y="290.5" width="16" height="1.5" fill="#FCBC24" opacity="0.65"/>
-  <rect x="28" y="276" width="1.5" height="16" fill="#FCBC24" opacity="0.65"/>
-  <rect x="1236" y="290.5" width="16" height="1.5" fill="#FCBC24" opacity="0.65"/>
-  <rect x="1250.5" y="276" width="1.5" height="16" fill="#FCBC24" opacity="0.65"/>
-  <rect width="1280" height="320" fill="url(#ngGold)" mask="url(#ngMask)"/>
-  <rect x="340" y="280" width="600" height="1.5" fill="url(#ngRule)"/>
+  <rect x="0.5" y="0.5" width="1279" height="259" rx="12" fill="#0B0B0E" stroke="#23201A" stroke-width="1"/>
+  <rect width="1280" height="260" fill="url(#ngGold)" mask="url(#ngMask)"/>
 </svg>
