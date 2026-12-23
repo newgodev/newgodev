@@ -28,6 +28,9 @@
 | Project | Role &amp; Verified Work |
 | --- | --- |
 | [**HiveForensics-AI/knolo-core**](https://github.com/HiveForensics-AI/knolo-core) (`Apache-2.0`) | **122 merged PRs** (`111 main` + `11 staging`) across `@knolo/core`, `@knolo/cli`, `@knolo/box`, `@knolo/mcp`, `@knolo/tools`, `@knolo/exchange`, `@knolo/reflex`, and host adapters: V5 binary/CBOR/VQF1/KITE/Cortex/KAR validation, browser-runtime purity, and regression suites. |
+| [**isaacs/node-lru-cache**](https://github.com/isaacs/node-lru-cache/pull/447) (`BlueOak-1.0.0`) | Open PR `#447`: honor `getOptions.allowStale` overrides in `LRUCache#find()` with unit regression coverage (`543/543` passing). |
+| [**isaacs/minimatch**](https://github.com/isaacs/minimatch/pull/359) (`BlueOak-1.0.0`) | Open PR `#359`: anchor Windows drive check in `windowsNoMagicRoot` so drive-relative globs retain wildcards and `nocase` matching (`472/472` passing). |
+| [**BYTEX-TRADE/bytex**](https://github.com/BYTEX-TRADE/bytex) (`C# / .NET`) | Open PRs &amp; v1.0.1 engineering contributions across `Bytex.Indicators` (`TEMA` + catalog &amp; contract tests), live Kraken sandbox execution, and core bug reports. |
 | **Immunefi (`Intmax V3` Audit Competition)** | Confirmed **Critical** (`#105161`) in inter-channel ERC-20 claim materialization. |
 
 ---
