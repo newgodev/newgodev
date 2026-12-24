@@ -25,6 +25,7 @@
 ### Open-Source &amp; Security Work
 
 - [**HiveForensics-AI/knolo-core**](https://github.com/HiveForensics-AI/knolo-core) (`Apache-2.0`): [merged PRs](https://github.com/HiveForensics-AI/knolo-core/pulls?q=is%3Apr+is%3Amerged+author%3Anewgodev) across core validation, binary/CBOR parsing, CLI/MCP path guards, and regression tests.
+- [**isaacs/minimatch**](https://github.com/isaacs/minimatch/commit/74ddc8b85b2754942374991b98eb680bd1ba66cd) (`BlueOak-1.0.0`): landed Windows drive-relative glob fix ([`74ddc8b`](https://github.com/isaacs/minimatch/commit/74ddc8b85b2754942374991b98eb680bd1ba66cd), `#359`).
 - **Immunefi (`Intmax V3`)**: reported Critical (`#105161`) in inter-channel ERC-20 claim materialization.
 
 ---
